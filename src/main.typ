@@ -18,7 +18,7 @@
   ],
   comment: [
     #v(0.5em)
-    Update on 2026/11/6
+    Update on 2026/12/15
   ],
 )
 
