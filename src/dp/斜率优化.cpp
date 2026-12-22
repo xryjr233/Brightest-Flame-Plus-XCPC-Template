@@ -1,7 +1,8 @@
 const int N = 5e5;
+using ll=long long;
 struct Line {
   int k, b;
-  bool F(int x) { return x * k + b; }
+  ll F(int x) { return 1ll * x * k + b; }
 } L[N + 10];
 bool Cov(Line l1, Line l2, Line l3) { // Insert l1,l1&l2 cover l3
   return 1ll * (l2.b - l1.b) * (l1.k - l3.k) >= 1ll * (l3.b - l1.b) * (l1.k - l2.k);
